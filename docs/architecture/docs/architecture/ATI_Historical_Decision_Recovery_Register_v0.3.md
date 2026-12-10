@@ -13,92 +13,37 @@ Missing entries must not be reconstructed by guessing.
 
 ### RECOVERED DECISIONS
 
-**Decision 1 — Governed Evidence-Based Intelligence Learning**
-- Status: Approved
-- Selected option: Option C
-- ATI learns from historical trades and NO TRADE decisions.
-- Detects patterns and market regimes.
-- Tests evidence-backed improvements.
-- Production changes require owner approval.
-- Experiments must be recorded.
+RECOVERY AND EVIDENCE STANDARD:
 
-**Decision 2 — Multi-Layer Evidence Integrity System**
-- Status: Approved
-- Selected option: Option C
-- Validates and cross-checks records.
-- Preserves original records.
-- Logs corrections and classifies reliability.
-- Unreliable data is blocked from production intelligence.
-- Maintains an audit trail.
+- A decision is VERIFIED only when its original decision record and approval evidence are available.
+- A previously recorded approval without its original evidence is marked PENDING VERIFICATION.
+- Missing titles, options and requirements must never be invented.
+- Suggestions and presented options must not be represented as approved decisions.
+- All historical corrections must remain traceable.
 
-**Decision 13**
-- Status: Approved
-- Selected option: Option C
-- Exact title and detailed requirements: Not yet recovered.
+| Decision ID | Recovered Decision / Subject | Recorded Selection | Evidence Status | Recovery Notes |
+|---|---|---|---|---|
+| 1 | Governed Evidence-Based Intelligence Learning | Option C | Approval recorded; original evidence pending verification | ATI learns from historical trades and NO TRADE decisions, detects patterns and market regimes, tests evidence-backed improvements, records experiments, and requires owner approval for production changes. |
+| 2 | Multi-Layer Evidence Integrity System | Option C | Approval recorded; original evidence pending verification | Validates and cross-checks records, preserves originals, logs corrections, classifies reliability, blocks unreliable data from production intelligence, and maintains an audit trail. |
+| 13 | Exact title not recovered | Option C | Approval recorded; details pending verification | Original title and detailed requirements must be recovered. |
+| 14 | Exact title not recovered | Option C | Approval recorded; details pending verification | Original title and detailed requirements must be recovered. |
+| 15 | Governed Adaptive Execution Orchestration | Option C | Approval recorded; original evidence pending verification | Includes priority queues, controlled parallelism, broker rate-limit protection, execution locks, protective-order priority, backpressure, revalidation and audit logs. Concurrency limits remain owner-defined. |
+| 16 | Learning System Cost Management & Financial Efficiency | Option C | Approval recorded; details pending verification | Detailed requirements must be recovered. |
+| 28 | Risk Engine Disagreement Protocol | Option B | Approval recorded; original evidence pending verification | Material disagreement blocks trades; the more restrictive risk assessment applies; discrepancies are recorded; owner is alerted; protective controls remain active until resolution. |
+| 59 | Multi-Device Synchronization & Session Continuity | Option C | Approval recorded; details pending verification | Detailed requirements must be recovered. |
+| 60 | User Data Export & Personal Data Control | Option C | Approval recorded; details pending verification | Detailed requirements must be recovered. |
+| 61 | Documentation & Knowledge Transfer | Option C | Approval recorded; details pending verification | Detailed requirements must be recovered. |
+| 62 | Deployment & Environment Separation | Option C | Approval recorded; details pending verification | Detailed requirements must be recovered. |
+| 63 | Production Readiness & Operational Acceptance | Option C | Approval recorded; details pending verification | Detailed requirements must be recovered. |
+| 89 | Hierarchical Timeframe Intelligence | Option C | Approval recorded; details pending verification | Detailed requirements must be recovered. |
+| 90 | Adaptive Market Regime Intelligence | Option C | Approval recorded; details pending verification | Detailed requirements must be recovered. |
+| 91 | Institutional-Grade Currency Intelligence | Option C not confirmed | Approval not verified | Previously presented. Do not classify as approved without original approval evidence. |
 
-**Decision 14**
-- Status: Approved
-- Selected option: Option C
-- Exact title and detailed requirements: Not yet recovered.
+RECOVERY LIMITATION:
 
-**Decision 15 — Governed Adaptive Execution Orchestration**
-- Status: Approved
-- Selected option: Option C
-- Includes priority queues and controlled parallelism.
-- Respects broker rate limits.
-- Uses execution locks.
-- Gives protective orders priority.
-- Includes backpressure, revalidation and audit logs.
-- Concurrency limits remain owner-defined.
+The entries above represent the currently recovered historical records. They are not a complete reconstruction of Decisions 1–100.
 
-**Decision 16 — Learning System Cost Management & Financial Efficiency**
-- Status: Approved
-- Selected option: Option C
-- Detailed requirements: Not yet recovered.
-
-**Decision 28 — Risk Engine Disagreement Protocol**
-- Status: Approved
-- Selected option: Option B
-- Material disagreement blocks trades.
-- The more restrictive risk assessment applies.
-- Discrepancies are recorded.
-- The owner is alerted.
-- Protective controls remain active until resolution.
-
-**Decision 59 — Multi-Device Synchronization & Session Continuity**
-- Status: Approved
-- Selected option: Option C
-
-**Decision 60 — User Data Export & Personal Data Control**
-- Status: Approved
-- Selected option: Option C
-
-**Decision 61 — Documentation & Knowledge Transfer**
-- Status: Approved
-- Selected option: Option C
-
-**Decision 62 — Deployment & Environment Separation**
-- Status: Approved
-- Selected option: Option C
-
-**Decision 63 — Production Readiness & Operational Acceptance**
-- Status: Approved
-- Selected option: Option C
-
-**Decision 89 — Hierarchical Timeframe Intelligence**
-- Status: Approved
-- Selected option: Option C
-
-**Decision 90 — Adaptive Market Regime Intelligence**
-- Status: Approved
-- Selected option: Option C
-
-**Decision 91 — Institutional-Grade Currency Intelligence**
-- Status: Presented
-- Approval: Not yet verified
-- Must not be marked approved without recovering the approval record.
-
----
+No missing decision may be reconstructed from assumptions, later architecture choices or inferred numbering.
 
 ### UNRECOVERED DECISIONS
 
